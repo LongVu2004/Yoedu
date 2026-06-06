@@ -23,7 +23,7 @@ const DashboardPage = () => {
   return (
     <div className="flex flex-col gap-8">
       {/* Header Section */}
-      <div className="bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg p-8 shadow-lg">
+      <div className="bg-gradient-to-right from-blue-600 to-purple-600 text-white rounded-lg p-8 shadow-lg">
         <h1 className="text-4xl font-bold mb-2">Dashboard</h1>
         <p className="text-blue-100 text-sm">Tổng quan hệ thống quản lý YOEDU</p>
       </div>
